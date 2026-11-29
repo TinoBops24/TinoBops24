@@ -1,8 +1,8 @@
-<picture>
+<a href="https://www.linkedin.com/in/tinomudai-bopoto-8b5841229/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
   <img src="assets/header-dark.svg" width="100%" alt="Hi, I'm Tino. Builder of things. A dotted globe centred on Africa, coloured as a heatmap.">
-</picture>
+</picture></a>
 
 ## How I work
 
