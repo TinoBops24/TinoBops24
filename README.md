@@ -22,7 +22,7 @@ I work across software, product and AI engineering, mostly on fintech and commer
       <b>Problem:</b> deciding whether to buy or rent a home in South Africa means juggling bond rates, deposits and rent increases with no clear answer.<br>
       <b>Built:</b> enter your real numbers and get a buy-or-rent verdict scored out of 100, with the reasoning shown, an AI explanation in plain language, and a chat to ask follow-up questions about your result. Uses the live prime lending rate.<br><br>
       <sub>Next.js · FastAPI · PostgreSQL on Azure · Azure AI Document Intelligence</sub><br>
-      <a href="https://own-advisor.vercel.app">Live demo</a> · <a href="https://github.com/TinoBops24/own-advisor">Code</a>
+      <a href="https://github.com/TinoBops24/own-advisor">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://wardrobe-rescue.azurewebsites.net/"><img src="assets/wardrobe-rescue.jpg" width="100%" alt="Wardrobe Rescue storefront headed Dress for Every Occasion Perfectly, with product cards priced in rand"></a>
@@ -30,12 +30,12 @@ I work across software, product and AI engineering, mostly on fintech and commer
       <b>Problem:</b> online fashion stores open on an overwhelming product grid when shoppers really want to know what to wear.<br>
       <b>Built:</b> an AI stylist. Describe an occasion, style or budget (or upload a photo of an item) and get curated outfit bundles, each scored and explained. Includes a full storefront, checkout and a protected admin portal.<br><br>
       <sub>ASP.NET Core 9 · Google Gemini · Firebase Auth + Firestore · Azure App Service · GitHub Actions (OIDC, no stored cloud secrets)</sub><br>
-      <a href="https://wardrobe-rescue.azurewebsites.net/">Live demo</a> · <a href="https://github.com/TinoBops24/wardrobe-rescue">Code</a>
+      <a href="https://github.com/TinoBops24/wardrobe-rescue">Code</a>
     </td>
   </tr>
 </table>
 
-## Tech stack
+## Technologies I've worked with
 
 **Languages**<br>
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logoColor=white)
