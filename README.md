@@ -10,7 +10,7 @@
 
 I'm a problem solver at heart. When I notice a problem, I research it first and check whether any existing tool or technology already solves it well. If nothing does, I build the solution myself, making the architecture decisions from the data model through to the interface people use.
 
-I work across software, product and AI engineering, mostly on fintech and commerce tools for the South African market.
+I work across software and product engineering, mostly on fintech and commerce tools for the South African market.
 
 ## Things I've shipped
 
