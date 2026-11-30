@@ -17,7 +17,7 @@ I work across software, product and AI engineering, mostly on fintech and commer
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://own-advisor.vercel.app"><img src="assets/buy-or-rent-advisor.png" alt="Buy or Rent Advisor landing page with a balance scale tipping toward Buy, scored 78.9 out of 100"></a>
+      <a href="https://own-advisor.vercel.app"><img src="assets/buy-or-rent-advisor.jpg" width="100%" alt="Buy or Rent Advisor hero: a modern house at dusk beside an example result card scoring Buy at 78.9 out of 100"></a>
       <h3><a href="https://own-advisor.vercel.app">Buy or Rent Advisor</a></h3>
       <b>Problem:</b> deciding whether to buy or rent a home in South Africa means juggling bond rates, deposits and rent increases with no clear answer.<br>
       <b>Built:</b> enter your real numbers and get a buy-or-rent verdict scored out of 100, with the reasoning shown, an AI explanation in plain language, and a chat to ask follow-up questions about your result. Uses the live prime lending rate.<br><br>
@@ -25,7 +25,7 @@ I work across software, product and AI engineering, mostly on fintech and commer
       <a href="https://own-advisor.vercel.app">Live demo</a> · <a href="https://github.com/TinoBops24/own-advisor">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://wardrobe-rescue.azurewebsites.net/"><img src="assets/wardrobe-rescue.png" alt="Wardrobe Rescue storefront headed Dress for Every Occasion Perfectly, with product cards priced in rand"></a>
+      <a href="https://wardrobe-rescue.azurewebsites.net/"><img src="assets/wardrobe-rescue.jpg" width="100%" alt="Wardrobe Rescue storefront headed Dress for Every Occasion Perfectly, with product cards priced in rand"></a>
       <h3><a href="https://wardrobe-rescue.azurewebsites.net/">Wardrobe Rescue</a></h3>
       <b>Problem:</b> online fashion stores open on an overwhelming product grid when shoppers really want to know what to wear.<br>
       <b>Built:</b> an AI stylist. Describe an occasion, style or budget (or upload a photo of an item) and get curated outfit bundles, each scored and explained. Includes a full storefront, checkout and a protected admin portal.<br><br>
